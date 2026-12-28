@@ -1,0 +1,205 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeb84e1fadcc83798878a22c3ba8e17b, type: 3}
+  m_Name: StrikeBook
+  m_EditorClassIdentifier: Assembly-CSharp::Overlook.StrikeBook
+  moves:
+  - key: jab
+    damage: 9
+    startup: 8
+    active: 2
+    recovery: 9
+    hitstun: 15
+    blockstun: 6
+    reach: 1.46
+    versusDamage: 7
+    versusReach: 1.98
+  - key: cross
+    damage: 12
+    startup: 7
+    active: 2
+    recovery: 9
+    hitstun: 15
+    blockstun: 6
+    reach: 1.58
+    versusDamage: 9
+    versusReach: 2.28
+  - key: hook
+    damage: 18
+    startup: 10
+    active: 3
+    recovery: 16
+    hitstun: 19
+    blockstun: 9
+    reach: 1.48
+    versusDamage: 17
+    versusReach: 2.57
+  - key: kick
+    damage: 17
+    startup: 17
+    active: 3
+    recovery: 17
+    hitstun: 19
+    blockstun: 9
+    reach: 2.05
+    versusDamage: 14
+    versusReach: 2.3
+  - key: sweep
+    damage: 17
+    startup: 12
+    active: 3
+    recovery: 15
+    hitstun: 19
+    blockstun: 9
+    reach: 1.83
+    versusDamage: 13
+    versusReach: 2.49
+  - key: finish
+    damage: 24
+    startup: 13
+    active: 3
+    recovery: 20
+    hitstun: 19
+    blockstun: 9
+    reach: 2.12
+    versusDamage: 21
+    versusReach: 2.73
+  - key: airkick
+    damage: 22
+    startup: 9
+    active: 3
+    recovery: 18
+    hitstun: 19
+    blockstun: 9
+    reach: 2.36
+    versusDamage: 16
+    versusReach: 2.45
+  - key: airjab
+    damage: 11
+    startup: 7
+    active: 2
+    recovery: 11
+    hitstun: 19
+    blockstun: 6
+    reach: 1.7
+    versusDamage: 9
+    versusReach: 2.12
+  - key: backkick
+    damage: 24
+    startup: 18
+    active: 3
+    recovery: 21
+    hitstun: 19
+    blockstun: 9
+    reach: 2.14
+    versusDamage: 20
+    versusReach: 2.45
+  - key: uppercut
+    damage: 23
+    startup: 12
+    active: 3
+    recovery: 16
+    hitstun: 19
+    blockstun: 9
+    reach: 1.42
+    versusDamage: 19
+    versusReach: 1.92
+  - key: knee
+    damage: 25
+    startup: 11
+    active: 3
+    recovery: 17
+    hitstun: 19
+    blockstun: 9
+    reach: 1.34
+    versusDamage: 19
+    versusReach: 1.58
+  - key: sidekick
+    damage: 23
+    startup: 16
+    active: 3
+    recovery: 20
+    hitstun: 19
+    blockstun: 9
+    reach: 2.25
+    versusDamage: 17
+    versusReach: 2.65
+  - key: riposte
+    damage: 22
+    startup: 7
+    active: 2
+    recovery: 18
+    hitstun: 19
+    blockstun: 6
+    reach: 1.72
+    versusDamage: 20
+    versusReach: 2.52
+  - key: palmstrike
+    damage: 21
+    startup: 11
+    active: 3
+    recovery: 19
+    hitstun: 19
+    blockstun: 9
+    reach: 1.68
+    versusDamage: 21
+    versusReach: 1.68
+  - key: wheelkick
+    damage: 27
+    startup: 20
+    active: 3
+    recovery: 26
+    hitstun: 19
+    blockstun: 9
+    reach: 2.17
+    versusDamage: 27
+    versusReach: 2.17
+  - key: tidecut
+    damage: 27
+    startup: 16
+    active: 3
+    recovery: 23
+    hitstun: 19
+    blockstun: 9
+    reach: 2.78
+    versusDamage: 27
+    versusReach: 2.78
+  - key: emberrush
+    damage: 24
+    startup: 11
+    active: 3
+    recovery: 19
+    hitstun: 19
+    blockstun: 9
+    reach: 2.28
+    versusDamage: 24
+    versusReach: 2.28
+  - key: rookfall
+    damage: 32
+    startup: 23
+    active: 3
+    recovery: 28
+    hitstun: 19
+    blockstun: 9
+    reach: 2.62
+    versusDamage: 32
+    versusReach: 2.62
+  - key: valearc
+    damage: 25
+    startup: 14
+    active: 3
+    recovery: 23
+    hitstun: 19
+    blockstun: 9
+    reach: 2.94
+    versusDamage: 25
+    versusReach: 2.94

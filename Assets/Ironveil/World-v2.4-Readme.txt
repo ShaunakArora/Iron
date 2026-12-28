@@ -1,0 +1,32 @@
+IRONVEIL — 2.4 COASTAL WORLD UPDATE
+Assets-only delta against the previous v2.3 Assets Update.
+Do not replace the entire Assets directory. Do not delete your existing animations or imported models.
+
+INSTALL
+1. Back up the current Unity project. Exit Play mode and close the Unity editor.
+2. Extract this archive, then merge its Assets folder into your existing Ironveil project. Replace matching files when prompted.
+3. Open the project in Unity 6 URP. Wait for all scripts and assets to import.
+4. Run Ironveil > Apply 2.4 world cleanup. This explicitly removes the four retired duel scenes and the redundant standalone valley scene; keeps MainMenu, BladeTerrace and 25 coastal stream tiles.
+5. Run Ironveil > Rebuild terrain caches once (native Unity updates derived TerrainData data). Then run Ironveil > Verify coastal world.
+6. Open Assets/Ironveil/World/MainMenu.unity and press Play. Choose Story.
+7. Use Regional map on the HUD; walk or ride beyond the valley into the continuous terrain. Ferry gates marked blue connect island routes; approach a terminal and press Interact. Ferry travel is a loading transition, not controllable sailing.
+8. Approach a house entrance and press Interact. Use E at the interior doorway or the Leave house button to return.
+
+CHANGES
+- 25 native TerrainData assets and scenes each 6,000 x 6,000 metres; total world bounds 30,000 x 30,000 metres including water. Four land masses, mountain regions, existing PBR terrain layer assets, revised density maps, 4,633 imported tree prefab placements and wave-shaded sea.
+- Old expedition selection, gate seals, teleport-to-expedition and its HUD removed. Existing story quests remain. Regional map marks ports and objectives. Port discoveries grant coins.
+- Removed broken single-renderer fern LOD additions from all four fern prefabs. Disabled suspect Cedar/Cherry tree instances and their misaligned low-detail variants; substituted Pine in tiles. Disabled obsolete cliff replicas and looping bird effect.
+- Physical collision uses authored static mesh colliders / trunk colliders instead of legacy invisible proxy rectangles. Original three story interiors reparented away from the hidden exterior. Eight village entrance markers and six ferry-lodge interiors added. Public interiors are simple reusable rooms, not bespoke AAA interiors. Horse body capsule and mounted clearance checks added. No non-kinematic rigidbody required for static buildings.
+- Rebalanced outdoor distance fog and night lighting; cloud step integration adjusted. Existing cinematic grade and motion settings maintained.
+
+VERIFICATION
+Offline checks: 25 terrain assets have 6,000m spans; all 40 shared height borders match exactly; 33 prefab/scene sets checked for duplicate serialized document IDs, component/root references and prefab target IDs. Four fern prefabs no longer contain the problematic LODGroup.
+No Unity executable was available in the editing environment. Unity live import, C# compilation, shader compilation, physics behavior, runtime animation, and device profiling are not verified. Use the included editor verification steps. The 900 km² map is a landscape foundation, not a fully populated AAA campaign; large areas remain sparse.
+
+PLAYTEST
+- Start story, approach the three original story doors and the new marked house doors.
+- Walk into walls, along paths, by foliage and through open streets; ensure no invisible blockade.
+- Mount/dismount; ride against walls, trees and steep surfaces. Try shore transitions and ferries.
+- Open regional map from the village, select quests, return to village; test indoor exits.
+- Exit story, start Blade Terrace, exit Play Mode and inspect Console.
+- Test Web, Android, iOS and Windows separately; tune streaming and graphics after profiling.

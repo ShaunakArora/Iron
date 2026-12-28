@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dc869527d295c82a112ca35f15d40ad, type: 3}
+  m_Name: CombatMotion
+  m_EditorClassIdentifier: Assembly-CSharp::Overlook.ProductionMotion
+  useImportedOnLegacyActors: 1
+  humanoidDriver: {fileID: 919132149155446097, guid: 311536138b8622a4895fa913884605e9, type: 3}
+  controller: {fileID: 9100000, guid: 3f4d5c2dad9f509e9a87c0434411c9e5, type: 2}
+  moves:
+  - action: jab
+    clip: {fileID: 7400000, guid: b0d3788de80167f49b9b5ecc4c364e73, type: 2}
+    impact: 0.46
+  - action: cross
+    clip: {fileID: 7400000, guid: 4cfee9da938c55d4d9635bf1b71d8c9c, type: 2}
+    impact: 0.48
+  - action: hook
+    clip: {fileID: 7400000, guid: 5f6a4b033d7e67547b85f9d57432814e, type: 2}
+    impact: 0.48
+  - action: kick
+    clip: {fileID: 7400000, guid: a2d1d589fa698734693c660ef9f322d7, type: 2}
+    impact: 0.48
+  - action: airkick
+    clip: {fileID: 7400000, guid: a64c97e3f53a2d14e8a7a53a978fa2dc, type: 2}
+    impact: 0.48
+  - action: airjab
+    clip: {fileID: 7400000, guid: f815bf5f17129f44496a622430c06cc1, type: 2}
+    impact: 0.47
+  - action: sweep
+    clip: {fileID: 7400000, guid: a64cf563573b72740bd3fcac19db7ed6, type: 2}
+    impact: 0.49
+  - action: finish
+    clip: {fileID: 7400000, guid: c4e70fa9a03e1474d9e57e70cddda40a, type: 2}
+    impact: 0.54
+  - action: backkick
+    clip: {fileID: 7400000, guid: 6599827b5cd7e124da4fa7d90019eb91, type: 2}
+    impact: 0.49
+  - action: uppercut
+    clip: {fileID: 7400000, guid: f815bf5f17129f44496a622430c06cc1, type: 2}
+    impact: 0.47
+  - action: sidekick
+    clip: {fileID: 7400000, guid: 6c584bd58c4a9d149ba17431baf285ce, type: 2}
+    impact: 0.53
+  - action: knee
+    clip: {fileID: 7400000, guid: 7f68164208f928f469873ab99fffad1a, type: 2}
+    impact: 0.48
+  - action: palmstrike
+    clip: {fileID: 7400000, guid: b0d3788de80167f49b9b5ecc4c364e73, type: 2}
+    impact: 0.46
+  - action: wheelkick
+    clip: {fileID: 7400000, guid: 1c9518ae38a6fa845a074d554d3d715c, type: 2}
+    impact: 0.53

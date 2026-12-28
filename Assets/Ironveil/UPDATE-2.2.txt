@@ -1,0 +1,18 @@
+IRONVEIL 2.2 — WITNESS OF THE VALLEY
+Install: quit Play Mode, back up the project, close Unity, merge this Assets folder into the existing project (replace matching files). Includes 2.1 fixes. Keep original meta files for unchanged assets. Reopen MainMenu. No ProjectSettings or server files in this update.
+
+Changes
+- Removed the old city and helipad geometry from the editable World prefab. Empty inactive compatibility anchors remain for existing references. All duel modes load the original Blade Terrace additive scene, no rooftop fallback. Previous alternate scene assets remain on disk but are no longer selected by the game.
+- Rebuilt Blade Terrace with a rectangular courtyard, fewer decorations, no scattered weapon displays, and closer training camera. Training uses one round, story trials two.
+- Offline Style now performs the selected blade attack in all duels; world combat uses it unless a learned technique is equipped. Training primary attacks also use the selected weapon; unarmed attacks do not render a sword in the hand. Weapon is drawn for the weapon animation rather than held during boxer stance. Powered Weapon costs 50 focus (offline); online host keeps existing protocol 7 timings/commands.
+- Loadout includes four actual model renders and weapon stats, a weapon technique preview and explicit Standard/Adept/Master progression. Ranks add +2/+4 blade damage offline; online damage is unchanged. They are not distinct costumes.
+- Persistent quest detail, clipped map route (no stray screen dots from map lines), less obstructive notices. Five Reaches witness seals earn coins and unlock discipline ranks every five through twenty (alternative to chapter unlocks).
+- Smoothed and lowered the jagged distant backdrop; corrected cliff prefab to grounded moss rock, adjusted horse seat and dismount clearance. No claim of new photorealistic art or motion-captured animation.
+
+QA (Unity required locally)
+1. Open MainMenu and inspect World prefab: city/helipad geometry must be gone. Play, start Story, check NPC, objective, map path, chapter trial and return.
+2. Choose each available weapon, view its rendered card and Play technique; change selection then equip, verify persistence. Locked ranks display requirements.
+3. Training: check weapon Style, Punch, Kick, jumping, guard, power Weapon, easy vs hard, rematch and exit. Story/local party should load same courtyard. Online requires matching running WSS server; test lobby, fight, return.
+4. Ride on slopes and across bridges, dismount on both sides and blocked locations. Test expansion, recovering seals and fast travel.
+5. Test Windows, Android, Web and iOS separately. No Unity editor installed in build environment; static checks and rendered weapon previews only, no claimed playtest.
+Known limits: Ronin and horse were adapted from posed models; deformation, weapon grip and animation need in-editor retargeting/weight-painting and actual testing. Online attack data is unchanged. Existing 25 terrain tiles remain, not a new map. No new third-party assets or licenses introduced; existing credits apply.

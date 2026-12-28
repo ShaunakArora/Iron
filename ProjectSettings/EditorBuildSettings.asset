@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Ironveil/World/MainMenu.unity
+    guid: fbb3ce46266c57b4ab56dfdd9106c61a
+  - enabled: 1
+    path: Assets/Ironveil/World/Stages/BladeTerrace.unity
+    guid: afc07d821291a074a13ca3c7b802df27
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach00.unity
+    guid: 39e9a4b1798f64944bf7df372ac5f408
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach01.unity
+    guid: 1ad9c90114e14be792e2e27c2f481003
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach02.unity
+    guid: ca3820683e3c740a946fe140ab528128
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach03.unity
+    guid: f263d911e30e619fe73ba500b8872b8e
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach04.unity
+    guid: a4852d90b0b45c914ce443d2feed6e1f
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach10.unity
+    guid: f75b5b491dfabad72ea17565fc49d715
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach11.unity
+    guid: e6ad717050687c7c8c01e83655772e72
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach12.unity
+    guid: 5da3645acec7c6f7d484d813cf6d5af9
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach13.unity
+    guid: 0ca462180b0dbf4216ea21cf1c525f78
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach14.unity
+    guid: 218c094c3213b869fe71848b81ccdc87
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach20.unity
+    guid: 02db16eb48167c8876a33934cdeff729
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach21.unity
+    guid: efdeb769c98393417c7a032e3482d4e5
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach22.unity
+    guid: 7d68a75108b3b60b5fdaf4ee3ebcf316
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach23.unity
+    guid: 25e358a728fa5fa12b2d73284d90dfb7
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach24.unity
+    guid: d2d9a48503fa6cddcab8eb38954dd239
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach30.unity
+    guid: 1cdbafe245b8230556cc1091fb4f5147
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach31.unity
+    guid: fa83ce4d462375a7640d8dd56b402766
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach32.unity
+    guid: f36cfe6465503b2be954d36b5ee30595
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach33.unity
+    guid: 2613eab92d293987ff799dac9d70739b
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach34.unity
+    guid: 9c30eac8df210887cc1c77cfd000928f
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach40.unity
+    guid: 080aa70ffe549e8fb4fd484e7f6c6a0b
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach41.unity
+    guid: a87181f9582591afa0f16a100705d80d
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach42.unity
+    guid: 670cb01e1336254c83193a91ce6fe6ff
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach43.unity
+    guid: 4ac9ae31b15728beeeb38e3c084ab05a
+  - enabled: 1
+    path: Assets/Ironveil/World/Provinces/Reach44.unity
+    guid: 302da83bf6c2db93a82483bbfb1f965e
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

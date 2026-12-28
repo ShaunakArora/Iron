@@ -1,0 +1,800 @@
+IRONVEIL    /    THE FOUR PATHS    1.9
+Cleanup record relative to the 1.8 ZIP
+======================================
+
+The changes are already applied to this copy. Keep your original source archives.
+No deletion commands are needed. Editor checks and server tests remain intentionally.
+
+1. Package dependencies removed from the manifest
+com.unity.collab-proxy
+com.unity.ide.rider
+
+Removed from the package lock
+com.unity.collab-proxy
+com.unity.ide.rider
+
+2. Earlier cleanup retained
+The separate Echo prototype, SectorZero, old server launcher, incompatible Toon shader
+installer and Toon package were already absent in the baseline. No ProjectEcho folder,
+auto-installer or com.unity.toonshader dependency was added. IronveilServer is the current
+multiplayer service. The retained ote.* and edge.name preferences preserve existing saves.
+
+3. In-game credit entries removed
+Memorie — Female Base Model was an unused editor-only source.
+Nyilonelycompany — the non-commercial deer is excluded. The existing valley deer is distinct.
+The superseded credit sheets and candidate sourcing list have been removed.
+See CREDITS.md for the current list, and PROJECT-AUDIT.md for rejected imports.
+
+4. Removed files, compared by archive path, excluding associated .meta files and folder records
+184 files. Unreferenced demo controllers and clips, redundant sources, fallback
+geometry, obsolete material files, former previews and superseded documents are included.
+
+ASSET-CREDITS.md
+Assets/EEJANAI_Team/Commons/Materials/samplemat1.mat
+Assets/EEJANAI_Team/Commons/Materials/samplemat3.mat
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/5 inch punch.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/axe kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/back fist.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/back kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/charge fist.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/combo.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/cressent kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/elbow chop.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/front sweep.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/jumping side kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/jumping uppercut.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/knee strike.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/kungfu samba.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/low kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/spinning axe kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/spinning elbow.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/super blast.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/Animator/webster side kick.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/akk.controller
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/combo.anim
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/elbow chop.anim
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/kungfu samba.anim
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/low kick.anim
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/spinning elbow.anim
+Assets/EEJANAI_Team/FreeFighterAnimations/Animations/super blast.anim
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/5 inch punch.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/axe kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/back fist.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/back kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/charge fist.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/combo.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/cressent kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/elbow chop.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/front sweep.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/jumping side kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/jumping uppercut.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/knee strike.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/kungfu samba.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/low kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/spinning axe kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/spinning elbow.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/super blast.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/FBX/webster side kick.fbx
+Assets/EEJANAI_Team/FreeFighterAnimations/Scenes/Sample.unity
+Assets/Ironveil/Editor/SourceModels/Assassin Character Model.fbx
+Assets/Ironveil/Editor/SourceModels/Female Base Model.fbx
+Assets/Ironveil/Editor/SourceModels/Horse.fbx
+Assets/Ironveil/Editor/SourceModels/Male Character.obj
+Assets/Ironveil/Resources/EdgeAtelier.shader
+Assets/Ironveil/Resources/EdgeEmber.bytes
+Assets/Ironveil/Resources/EdgeEmber1.bytes
+Assets/Ironveil/Resources/EdgeEmber2.bytes
+Assets/Ironveil/Resources/EdgeEmberPatrol.bytes
+Assets/Ironveil/Resources/EdgeEmberVillage.bytes
+Assets/Ironveil/Resources/EdgeRook.bytes
+Assets/Ironveil/Resources/EdgeRook1.bytes
+Assets/Ironveil/Resources/EdgeRook2.bytes
+Assets/Ironveil/Resources/EdgeRookPatrol.bytes
+Assets/Ironveil/Resources/EdgeRookVillage.bytes
+Assets/Ironveil/Resources/EdgeTide.bytes
+Assets/Ironveil/Resources/EdgeTide1.bytes
+Assets/Ironveil/Resources/EdgeTide2.bytes
+Assets/Ironveil/Resources/EdgeTideVillage.bytes
+Assets/Ironveil/Resources/EdgeVale.bytes
+Assets/Ironveil/Resources/EdgeVale1.bytes
+Assets/Ironveil/Resources/EdgeVale2.bytes
+Assets/Ironveil/Resources/EdgeValePatrol.bytes
+Assets/Ironveil/Resources/EdgeValeVillage.bytes
+Assets/Ironveil/Resources/FourPaths.bytes
+Assets/Ironveil/Resources/NPCBo.bytes
+Assets/Ironveil/Resources/NPCHermit.bytes
+Assets/Ironveil/Resources/NPCHui.bytes
+Assets/Ironveil/Resources/NPCJin.bytes
+Assets/Ironveil/Resources/NPCJun.bytes
+Assets/Ironveil/Resources/NPCLan.bytes
+Assets/Ironveil/Resources/NPCLiang.bytes
+Assets/Ironveil/Resources/NPCMei.bytes
+Assets/Ironveil/Resources/NPCNan.bytes
+Assets/Ironveil/Resources/NPCRen.bytes
+Assets/Ironveil/Resources/NPCShun.bytes
+Assets/Ironveil/Resources/NPCStablehand.bytes
+Assets/Ironveil/Resources/NPCYao.bytes
+Assets/Ironveil/Resources/SculptBo.bytes
+Assets/Ironveil/Resources/SculptEmber.bytes
+Assets/Ironveil/Resources/SculptHermit.bytes
+Assets/Ironveil/Resources/SculptHui.bytes
+Assets/Ironveil/Resources/SculptJin.bytes
+Assets/Ironveil/Resources/SculptJun.bytes
+Assets/Ironveil/Resources/SculptLan.bytes
+Assets/Ironveil/Resources/SculptLiang.bytes
+Assets/Ironveil/Resources/SculptMei.bytes
+Assets/Ironveil/Resources/SculptNan.bytes
+Assets/Ironveil/Resources/SculptRen.bytes
+Assets/Ironveil/Resources/SculptRook.bytes
+Assets/Ironveil/Resources/SculptShun.bytes
+Assets/Ironveil/Resources/SculptStablehand.bytes
+Assets/Ironveil/Resources/SculptTide.bytes
+Assets/Ironveil/Resources/SculptVale.bytes
+Assets/Ironveil/Resources/SculptYao.bytes
+Assets/Ironveil/Resources/ValleyDeer.bytes
+Assets/Ironveil/Resources/ValleyDeerSkin.bytes
+Assets/Ironveil/Resources/ValleyHorse.bytes
+Assets/Ironveil/Resources/ValleyHorseSkin.bytes
+Assets/Ironveil/World/Art/Paint0553.mat
+Assets/Ironveil/World/Art/Paint0554.mat
+Assets/Ironveil/World/Art/Paint0555.mat
+Assets/Ironveil/World/Art/Paint0556.mat
+Assets/Ironveil/World/Art/Paint0558.mat
+Assets/Ironveil/World/Art/Paint0559.mat
+Assets/Ironveil/World/Art/Paint0560.mat
+Assets/Ironveil/World/Art/Paint0561.mat
+Assets/Ironveil/World/Art/Paint0562.mat
+Assets/Ironveil/World/Art/Paint0563.mat
+Assets/Ironveil/World/Art/Paint0564.mat
+Assets/Ironveil/World/Art/Paint0565.mat
+Assets/Ironveil/World/Art/Paint0566.mat
+Assets/Ironveil/World/Art/Paint0567.mat
+Assets/Ironveil/World/Art/Paint0568.mat
+Assets/Ironveil/World/Art/Paint0569.mat
+Assets/Ironveil/World/Art/Paint0570.mat
+Assets/Ironveil/World/Art/Paint0571.mat
+Assets/Ironveil/World/Art/Paint0572.mat
+Assets/Ironveil/World/Art/Paint0573.mat
+Assets/Ironveil/World/Art/Paint0575.mat
+Assets/Ironveil/World/Art/Paint0601.mat
+Assets/Ironveil/World/Art/Paint0602.mat
+Assets/Ironveil/World/Art/Paint0603.mat
+Assets/Ironveil/World/Art/Paint0604.mat
+Assets/Ironveil/World/Art/Paint0605.mat
+Assets/Ironveil/World/Art/Paint0606.mat
+Assets/Ironveil/World/Art/Paint0607.mat
+Assets/Ironveil/World/Art/Paint0608.mat
+Assets/Ironveil/World/Art/Paint0609.mat
+Assets/Ironveil/World/Art/Paint0610.mat
+Assets/Ironveil/World/Art/Paint0611.mat
+Assets/Ironveil/World/Art/Paint0612.mat
+Assets/Ironveil/World/Art/Paint0613.mat
+Assets/Ironveil/World/Art/Paint0614.mat
+Assets/Ironveil/World/Art/Paint0615.mat
+Assets/Ironveil/World/Art/Paint0616.mat
+Assets/Ironveil/World/Art/Paint0618.mat
+Assets/Ironveil/World/Art/Paint0624.mat
+Assets/Ironveil/World/Art/Paint0640.mat
+Assets/Ironveil/World/Art/Paint0656.mat
+Assets/Ironveil/World/Art/Skin0574.asset
+Assets/Ironveil/World/Art/Skin0617.asset
+Assets/Ironveil/World/Art/Skin0623.asset
+Assets/Ironveil/World/Art/Skin0639.asset
+Assets/Ironveil/World/Art/Skin0655.asset
+Assets/Ironveil/World/Surface.mat
+Assets/Polyeler/EssentialNaturePack/DemoScene/EssentialNaturePackDemo.unity
+Assets/Polyeler/EssentialNaturePack/Materials/SKY.mat
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/BackGround.exr
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_GreenGround.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_GreenGround_N.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Ground.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Ground_N.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Leaves.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Leaves_N.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Road.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Forest_Road_N.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/Ginkgo_wood_N.png
+Assets/Polyeler/EssentialNaturePack/Materials/Textures/SawtoothOak_wood_N.png
+Assets/Polyeler/EssentialNaturePack/Prefabs/Decayed_wood_B.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Decayed_wood_C.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Decayed_wood_D.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Decayed_wood_E.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/FallenLeaves.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Mugwort.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Rock_A.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Rock_B.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Rock_C.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/Rock_D.prefab
+Assets/Polyeler/EssentialNaturePack/Prefabs/ViolaGrypoceras.prefab
+Assets/Polyeler/EssentialNaturePack/Terrain/Forest_GreenGround.terrainlayer
+Assets/Polyeler/EssentialNaturePack/Terrain/Forest_Ground.terrainlayer
+Assets/Polyeler/EssentialNaturePack/Terrain/Forest_Leaves.terrainlayer
+Assets/Polyeler/EssentialNaturePack/Terrain/Forest_Road.terrainlayer
+Assets/Polyeler/EssentialNaturePack/Terrain/New Terrain.asset
+PRODUCTION-ASSETS.md
+VERIFICATION-v1.8.txt
+
+5. Replaced hall pieces
+534 cubes and 48 cylinders replaced. Each line records parent, original type and GameObject ID.
+Cloud Gate temple | Cube | 52968433321427485
+Hidden hermitage interior | Cube | 56457024609001745
+Hidden hermitage | Cube | 59412423639373990
+Nan's tea house interior | Cube | 60618706075041368
+Nan's tea house | Cube | 63508224161588205
+Cloud Gate temple | Cube | 65875427553680298
+Cloud Gate temple | Cube | 67096469992615459
+Cloud Gate temple interior | Cube | 90931196140371406
+Nan's tea house interior | Cube | 97511597343777675
+Nan's tea house | Cube | 115864249912341107
+Hidden hermitage | Cube | 148455918517146558
+Hidden hermitage | Cylinder | 152746330469452378
+Nan's tea house interior | Cube | 158217963894347247
+Cloud Gate temple interior | Cube | 161136321254162164
+Nan's tea house | Cube | 209539713831867337
+Nan's tea house interior | Cube | 212163001165196182
+Cloud Gate temple interior | Cylinder | 231906414957492662
+Cloud Gate temple interior | Cube | 245081161517153838
+Nan's tea house | Cube | 246489700287538621
+Hidden hermitage | Cube | 282554907871667429
+Nan's tea house | Cube | 292942658358213265
+Hidden hermitage interior | Cube | 299421531516733069
+Hidden hermitage interior | Cube | 313782813013106113
+Hidden hermitage | Cube | 320651668761382042
+Cloud Gate temple interior | Cube | 328467259481196799
+Nan's tea house interior | Cylinder | 355979936671770776
+Hidden hermitage interior | Cube | 360397213857738048
+Nan's tea house | Cube | 413447648326917393
+Cloud Gate temple | Cube | 416635273670644037
+Cloud Gate temple interior | Cylinder | 473539324743500171
+Hidden hermitage interior | Cube | 474665082827964023
+Hidden hermitage interior | Cube | 486213647473527418
+Nan's tea house interior | Cube | 499892083311269804
+Nan's tea house | Cube | 521335052792581597
+Nan's tea house interior | Cube | 536747431682723899
+Hidden hermitage interior | Cylinder | 546622243245197406
+Cloud Gate temple | Cube | 565036459814595759
+Cloud Gate temple | Cube | 571830707636765311
+Cloud Gate temple interior | Cube | 580563745962351894
+Cloud Gate temple | Cube | 593770093275040079
+Cloud Gate temple | Cube | 600485284689580709
+Cloud Gate temple | Cube | 608438177413451166
+Hidden hermitage | Cube | 650599977007266226
+Cloud Gate temple interior | Cube | 667416596009312362
+Hidden hermitage | Cube | 697349917040544624
+Hidden hermitage | Cube | 712611085493339273
+Hidden hermitage interior | Cube | 722691364252146955
+Cloud Gate temple interior | Cube | 746980686286308143
+Cloud Gate temple interior | Cube | 758843801377619489
+Hidden hermitage | Cube | 799223260864348109
+Nan's tea house | Cube | 809442732426651235
+Hidden hermitage interior | Cube | 809952497185831533
+Cloud Gate temple | Cube | 814699267574162735
+Cloud Gate temple | Cube | 817316982639304216
+Nan's tea house | Cube | 818994461752983336
+Nan's tea house interior | Cube | 834146240279810950
+Nan's tea house | Cube | 843891968653295469
+Hidden hermitage interior | Cube | 855267470421663340
+Nan's tea house interior | Cube | 886959335999083395
+Cloud Gate temple interior | Cube | 923221531572994535
+Cloud Gate temple | Cube | 924828278533623370
+Nan's tea house | Cube | 931701320210961638
+Cloud Gate temple interior | Cube | 951918059831650647
+Nan's tea house interior | Cube | 982181454153604003
+Hidden hermitage interior | Cube | 992677170568696188
+Cloud Gate temple interior | Cube | 997744415017919642
+Nan's tea house | Cube | 1004924115934843102
+Cloud Gate temple | Cube | 1034487788270459239
+Hidden hermitage interior | Cube | 1042455359224707859
+Cloud Gate temple interior | Cube | 1091496377552726873
+Nan's tea house interior | Cube | 1095144076141956279
+Cloud Gate temple interior | Cube | 1120241308200291186
+Nan's tea house interior | Cube | 1132871637898215627
+Nan's tea house interior | Cube | 1139931900242466257
+Hidden hermitage interior | Cube | 1149096269508359752
+Nan's tea house interior | Cube | 1166686088929589338
+Nan's tea house interior | Cylinder | 1180852469530372961
+Cloud Gate temple interior | Cube | 1188347903772507385
+Cloud Gate temple | Cube | 1192365466130919701
+Nan's tea house | Cube | 1206997563620321821
+Cloud Gate temple | Cube | 1222531967162675797
+Nan's tea house | Cube | 1229054560319593795
+Cloud Gate temple | Cube | 1233669450071948440
+Cloud Gate temple | Cube | 1239540217999045651
+Nan's tea house interior | Cube | 1272828029925209976
+Hidden hermitage | Cube | 1275681123515673218
+Cloud Gate temple | Cube | 1291921190922024098
+Nan's tea house interior | Cube | 1295254446988806593
+Nan's tea house interior | Cube | 1350564536867188848
+Cloud Gate temple | Cube | 1368838303735641223
+Cloud Gate temple interior | Cube | 1381026936285370192
+Hidden hermitage interior | Cube | 1405088107051747938
+Nan's tea house interior | Cube | 1424986240619333164
+Nan's tea house | Cube | 1455525438578911381
+Hidden hermitage | Cube | 1466122013229385337
+Hidden hermitage | Cube | 1474827421085154349
+Nan's tea house interior | Cube | 1506830884567611642
+Cloud Gate temple interior | Cube | 1535694773365907909
+Nan's tea house interior | Cube | 1563241107591053973
+Cloud Gate temple interior | Cylinder | 1571016711094191788
+Cloud Gate temple interior | Cube | 1585111711321405936
+Cloud Gate temple | Cube | 1587145103883667913
+Nan's tea house | Cube | 1590010323880293294
+Cloud Gate temple | Cube | 1596742331076108163
+Cloud Gate temple | Cube | 1611540448204844981
+Cloud Gate temple interior | Cube | 1632818912258149246
+Hidden hermitage | Cube | 1639310489088091375
+Cloud Gate temple interior | Cube | 1655277503871011142
+Cloud Gate temple interior | Cube | 1656390077539336238
+Hidden hermitage | Cube | 1704246423740738367
+Cloud Gate temple interior | Cube | 1712623723745151190
+Hidden hermitage | Cube | 1766978640680584775
+Nan's tea house | Cube | 1770990749474323508
+Cloud Gate temple | Cube | 1803478448703093651
+Hidden hermitage | Cube | 1810164194591219956
+Hidden hermitage | Cube | 1841612353254879027
+Hidden hermitage | Cube | 1864034515113688331
+Cloud Gate temple | Cube | 1886875807494262111
+Nan's tea house interior | Cube | 1905355904132983098
+Cloud Gate temple | Cube | 1938076436132410581
+Hidden hermitage | Cube | 1957285648378794807
+Nan's tea house interior | Cube | 1978772951820242119
+Hidden hermitage interior | Cube | 2012921887826266507
+Hidden hermitage interior | Cube | 2087551343553613529
+Nan's tea house | Cube | 2087552731522273723
+Nan's tea house interior | Cylinder | 2094182675334734229
+Cloud Gate temple interior | Cube | 2099296219640329682
+Hidden hermitage interior | Cube | 2124460847389655065
+Nan's tea house interior | Cube | 2130801181654338034
+Nan's tea house | Cube | 2133916904159371795
+Hidden hermitage interior | Cube | 2135167905378657074
+Nan's tea house | Cube | 2141325401905268320
+Nan's tea house | Cube | 2150670897093923016
+Hidden hermitage | Cube | 2183728072561444714
+Cloud Gate temple | Cube | 2184211037714082919
+Cloud Gate temple | Cube | 2184825804367755256
+Hidden hermitage interior | Cube | 2232494330615091036
+Cloud Gate temple interior | Cube | 2241550033306700997
+Nan's tea house | Cube | 2245149037961322368
+Nan's tea house interior | Cube | 2272042039786877358
+Hidden hermitage interior | Cube | 2307311767647370904
+Nan's tea house | Cube | 2316190885594137266
+Cloud Gate temple | Cube | 2344480002669320049
+Hidden hermitage | Cube | 2356780581382535918
+Nan's tea house | Cube | 2362367655442062359
+Nan's tea house interior | Cube | 2367087421150580555
+Cloud Gate temple | Cube | 2371322890742569243
+Hidden hermitage interior | Cube | 2374020889516293096
+Hidden hermitage interior | Cube | 2376454465123409438
+Nan's tea house interior | Cube | 2396670177981230797
+Hidden hermitage | Cube | 2397486420599680383
+Hidden hermitage interior | Cube | 2413889256982137852
+Cloud Gate temple | Cube | 2438172752461326815
+Nan's tea house interior | Cube | 2461753108304881266
+Hidden hermitage | Cube | 2462810661228128153
+Cloud Gate temple | Cube | 2507021836471968779
+Hidden hermitage interior | Cube | 2528741501774231490
+Cloud Gate temple | Cylinder | 2528922295618640374
+Hidden hermitage interior | Cylinder | 2550276879130057053
+Cloud Gate temple interior | Cube | 2598676031940407952
+Nan's tea house | Cube | 2617110293258469446
+Cloud Gate temple | Cube | 2626565315465973499
+Hidden hermitage interior | Cube | 2633239860677497875
+Hidden hermitage interior | Cube | 2654471488524004681
+Nan's tea house | Cube | 2662753620501772201
+Hidden hermitage interior | Cube | 2668805466385988192
+Cloud Gate temple | Cube | 2673644507298960523
+Cloud Gate temple | Cube | 2681818361225753382
+Cloud Gate temple interior | Cube | 2701200955893659109
+Cloud Gate temple interior | Cube | 2706379832487762090
+Cloud Gate temple interior | Cube | 2711332367403551827
+Nan's tea house | Cube | 2732935817159563398
+Cloud Gate temple | Cube | 2782122704001093053
+Cloud Gate temple interior | Cube | 2815770915102311547
+Cloud Gate temple interior | Cube | 2824762646699805400
+Hidden hermitage interior | Cube | 2831275113217721721
+Hidden hermitage interior | Cube | 2832978806143952546
+Nan's tea house | Cube | 2833418392802221678
+Cloud Gate temple | Cube | 2853942456716495531
+Hidden hermitage interior | Cube | 2859103379480726872
+Nan's tea house interior | Cube | 2869832617243212011
+Cloud Gate temple | Cube | 2879130477058629361
+Cloud Gate temple | Cube | 2880839422805808244
+Cloud Gate temple interior | Cube | 2921133223526270698
+Hidden hermitage interior | Cube | 2923345973996166137
+Cloud Gate temple | Cube | 2930080103409140514
+Cloud Gate temple | Cube | 2934744656975528536
+Hidden hermitage interior | Cylinder | 2947950527978131493
+Hidden hermitage interior | Cube | 2962675784498335829
+Cloud Gate temple | Cube | 3012789811653100282
+Cloud Gate temple interior | Cube | 3023231084188940962
+Cloud Gate temple | Cube | 3048020581199094661
+Nan's tea house | Cylinder | 3065599060393145181
+Hidden hermitage interior | Cube | 3074012647594819596
+Nan's tea house | Cube | 3075158485151988363
+Hidden hermitage | Cube | 3077161821162194511
+Cloud Gate temple | Cube | 3093716368697078900
+Cloud Gate temple interior | Cube | 3109356750245699560
+Nan's tea house interior | Cube | 3113928148925220640
+Nan's tea house | Cube | 3119141192549317698
+Hidden hermitage interior | Cube | 3134609443583918125
+Nan's tea house | Cube | 3140039824017658780
+Cloud Gate temple | Cube | 3142427117121487215
+Hidden hermitage interior | Cube | 3152485675804669103
+Nan's tea house | Cube | 3165801286352376497
+Cloud Gate temple | Cube | 3171640370698679737
+Nan's tea house interior | Cube | 3202197728980392967
+Hidden hermitage interior | Cube | 3214752336063900801
+Hidden hermitage interior | Cylinder | 3229759931879958616
+Hidden hermitage | Cube | 3273225265076785752
+Nan's tea house | Cube | 3274044609336122439
+Hidden hermitage | Cube | 3281697662095654504
+Cloud Gate temple | Cube | 3295574472327482310
+Hidden hermitage interior | Cube | 3307413533272162107
+Cloud Gate temple | Cube | 3308145573064297710
+Cloud Gate temple | Cube | 3323441231002650573
+Cloud Gate temple interior | Cube | 3323706345211969121
+Nan's tea house interior | Cube | 3329527782366611748
+Hidden hermitage | Cube | 3332073897126424789
+Nan's tea house interior | Cube | 3343587648249647052
+Nan's tea house interior | Cube | 3351501569292906683
+Nan's tea house interior | Cylinder | 3354464929667926630
+Hidden hermitage | Cube | 3354971632289142724
+Cloud Gate temple interior | Cube | 3398088478656904607
+Hidden hermitage interior | Cube | 3400969613033187938
+Hidden hermitage interior | Cube | 3408350435520645109
+Nan's tea house interior | Cube | 3422432482723287928
+Hidden hermitage interior | Cube | 3426979972005508181
+Nan's tea house interior | Cube | 3463991313166462246
+Cloud Gate temple interior | Cube | 3464506576829610176
+Cloud Gate temple interior | Cube | 3483399849723038550
+Nan's tea house interior | Cube | 3521584786749536681
+Hidden hermitage interior | Cube | 3524773657274847298
+Hidden hermitage interior | Cube | 3576503783197359136
+Cloud Gate temple interior | Cube | 3582817889345550880
+Cloud Gate temple interior | Cube | 3588602072644101297
+Cloud Gate temple interior | Cube | 3590482483228970825
+Nan's tea house | Cube | 3624789284125367446
+Nan's tea house interior | Cylinder | 3633668942289254144
+Nan's tea house interior | Cylinder | 3645279268398718649
+Cloud Gate temple interior | Cube | 3667823698569872495
+Hidden hermitage interior | Cube | 3691906644087580958
+Nan's tea house interior | Cylinder | 3711614168824153535
+Hidden hermitage interior | Cube | 3721829249128484359
+Cloud Gate temple interior | Cube | 3751715327327561703
+Nan's tea house interior | Cube | 3778671865075782018
+Nan's tea house interior | Cube | 3784490541825922701
+Hidden hermitage | Cube | 3799635111581036167
+Cloud Gate temple | Cube | 3823232720915136552
+Nan's tea house interior | Cube | 3849706707966870906
+Nan's tea house | Cylinder | 3872065663788227766
+Nan's tea house | Cube | 3872810871205483450
+Cloud Gate temple interior | Cube | 3875473299224255610
+Cloud Gate temple interior | Cube | 3878856029232374673
+Nan's tea house | Cube | 3881433826944429420
+Nan's tea house interior | Cube | 3883174371072417571
+Hidden hermitage | Cube | 3894615413678500031
+Nan's tea house | Cube | 3903828782037398895
+Hidden hermitage interior | Cube | 3905650805513897816
+Hidden hermitage | Cube | 3907709969460423168
+Cloud Gate temple interior | Cylinder | 3910254982506014887
+Cloud Gate temple | Cube | 3911937821380084764
+Cloud Gate temple | Cube | 3934867100456281998
+Nan's tea house interior | Cube | 3980809442027541994
+Cloud Gate temple | Cube | 3982072781261867575
+Nan's tea house | Cube | 4003700974904071298
+Cloud Gate temple | Cube | 4004204843442211011
+Cloud Gate temple interior | Cylinder | 4018770139201499036
+Cloud Gate temple interior | Cube | 4055015944563624232
+Nan's tea house interior | Cube | 4068852718550474415
+Cloud Gate temple | Cube | 4076067854939830362
+Hidden hermitage | Cube | 4084763550068465191
+Cloud Gate temple interior | Cube | 4114888914065095944
+Nan's tea house | Cube | 4129177553440320350
+Hidden hermitage | Cube | 4142029045113264251
+Cloud Gate temple | Cube | 4143862234770007134
+Cloud Gate temple interior | Cube | 4152375622881586428
+Nan's tea house | Cube | 4174368531663404197
+Hidden hermitage interior | Cube | 4188154615486779250
+Cloud Gate temple interior | Cube | 4198749090712041661
+Hidden hermitage interior | Cube | 4205884640153942739
+Nan's tea house interior | Cube | 4245859214276124030
+Nan's tea house | Cube | 4255489946698873852
+Hidden hermitage interior | Cube | 4290676114401933602
+Cloud Gate temple | Cube | 4296970720262616782
+Nan's tea house | Cube | 4305726706134744694
+Hidden hermitage | Cube | 4306360054866806736
+Nan's tea house interior | Cube | 4323870554125928825
+Hidden hermitage interior | Cube | 4325305101995286176
+Cloud Gate temple interior | Cube | 4330674150745623929
+Hidden hermitage interior | Cube | 4331314240069619786
+Cloud Gate temple interior | Cube | 4367954215912034804
+Nan's tea house | Cube | 4384222173404496945
+Hidden hermitage interior | Cylinder | 4395513784942242509
+Hidden hermitage interior | Cube | 4395925932793085362
+Cloud Gate temple | Cube | 4432479752062663043
+Hidden hermitage interior | Cube | 4443645772398567344
+Cloud Gate temple interior | Cube | 4447057276066549262
+Nan's tea house interior | Cube | 4453310658064459259
+Nan's tea house interior | Cube | 4454286001833138551
+Hidden hermitage interior | Cylinder | 4502747936319567724
+Hidden hermitage interior | Cube | 4503840934545187334
+Cloud Gate temple | Cube | 4558144802531689809
+Nan's tea house interior | Cube | 4572703886101625616
+Nan's tea house interior | Cube | 4603409259203413296
+Hidden hermitage interior | Cube | 4619910304782547810
+Hidden hermitage | Cube | 4653946862243501476
+Nan's tea house interior | Cube | 4659243179563586037
+Cloud Gate temple | Cube | 4660894496521945217
+Nan's tea house | Cube | 4692462310830901320
+Cloud Gate temple interior | Cube | 4705230035813246606
+Cloud Gate temple interior | Cube | 4718832425909449661
+Nan's tea house | Cube | 4727840342567163972
+Nan's tea house interior | Cube | 4739176025350738825
+Nan's tea house | Cube | 4765172198188304065
+Nan's tea house | Cube | 4782807124492808940
+Cloud Gate temple interior | Cube | 4787703469243194401
+Nan's tea house | Cube | 4793679901286150673
+Cloud Gate temple interior | Cube | 4861328839055824400
+Hidden hermitage interior | Cube | 4863662032108682689
+Hidden hermitage | Cube | 4890413886372938245
+Hidden hermitage | Cube | 4913672651506855320
+Cloud Gate temple | Cube | 4917367685838598769
+Cloud Gate temple | Cube | 4931771163788663916
+Nan's tea house interior | Cylinder | 4935591058838031227
+Hidden hermitage interior | Cylinder | 4946841130109634853
+Cloud Gate temple interior | Cube | 4954841026787007796
+Nan's tea house | Cube | 4959801538042171983
+Cloud Gate temple | Cube | 4966001054011726964
+Nan's tea house interior | Cube | 4969335393991267184
+Hidden hermitage interior | Cube | 4975421563836468671
+Hidden hermitage interior | Cube | 4994281456565755608
+Nan's tea house | Cube | 4999206418762921201
+Hidden hermitage | Cube | 5001565848886434578
+Cloud Gate temple interior | Cube | 5059963248977808114
+Cloud Gate temple | Cube | 5063410270556801986
+Nan's tea house | Cube | 5072261194200031417
+Hidden hermitage | Cube | 5140934206204935649
+Cloud Gate temple | Cube | 5149828719087142511
+Hidden hermitage | Cube | 5161350078763696880
+Hidden hermitage | Cube | 5162941528612774632
+Cloud Gate temple | Cube | 5194718060328466638
+Cloud Gate temple | Cube | 5217040466668667730
+Cloud Gate temple interior | Cube | 5224391715623878725
+Cloud Gate temple | Cube | 5270796017426179321
+Nan's tea house | Cube | 5330864813453246517
+Nan's tea house interior | Cube | 5332936354983199548
+Nan's tea house interior | Cube | 5339220466150927274
+Hidden hermitage interior | Cube | 5344717194853208272
+Cloud Gate temple interior | Cube | 5365647838142369048
+Nan's tea house interior | Cube | 5369029904069971464
+Cloud Gate temple interior | Cube | 5389235798647550487
+Hidden hermitage | Cube | 5403934497119405822
+Nan's tea house interior | Cube | 5406596030419647087
+Cloud Gate temple interior | Cube | 5410999857892529697
+Cloud Gate temple | Cube | 5414282138855915076
+Hidden hermitage interior | Cylinder | 5420805587057238121
+Cloud Gate temple | Cube | 5434897055564236707
+Hidden hermitage | Cube | 5451043878604359910
+Cloud Gate temple | Cube | 5455858244253304180
+Cloud Gate temple | Cube | 5458774351568261708
+Cloud Gate temple | Cylinder | 5470347063178873333
+Cloud Gate temple | Cube | 5484024709074308577
+Hidden hermitage interior | Cube | 5486708358618263040
+Nan's tea house interior | Cube | 5489968755371114708
+Hidden hermitage interior | Cube | 5490473517319386923
+Cloud Gate temple interior | Cube | 5494849859607931481
+Hidden hermitage interior | Cube | 5495529798261814073
+Nan's tea house interior | Cube | 5498273608996266259
+Cloud Gate temple interior | Cylinder | 5537607471527145079
+Hidden hermitage interior | Cube | 5549153177258232120
+Hidden hermitage | Cube | 5554035936732413101
+Nan's tea house interior | Cube | 5570614065279344644
+Nan's tea house interior | Cube | 5593615812927987857
+Cloud Gate temple interior | Cylinder | 5611696133628612099
+Nan's tea house | Cube | 5620495268422983314
+Hidden hermitage | Cube | 5622030760292445942
+Cloud Gate temple | Cube | 5628166735409231094
+Nan's tea house | Cube | 5649726468126976958
+Cloud Gate temple | Cube | 5680225212727683843
+Hidden hermitage | Cube | 5683319741427352563
+Nan's tea house | Cube | 5697598930437534169
+Nan's tea house interior | Cube | 5702358660702466129
+Nan's tea house | Cube | 5748160423673976972
+Hidden hermitage | Cube | 5889310792777669173
+Nan's tea house | Cube | 5890393320102518163
+Hidden hermitage interior | Cube | 5892104775807008144
+Nan's tea house interior | Cube | 5900449505621774641
+Cloud Gate temple | Cube | 5909699363768848870
+Hidden hermitage interior | Cylinder | 5910961004268687706
+Hidden hermitage | Cube | 5951307315186013903
+Hidden hermitage interior | Cube | 5951952165997131237
+Nan's tea house | Cube | 5952540560152805473
+Nan's tea house interior | Cube | 6046676066431633494
+Hidden hermitage interior | Cube | 6055016929226064121
+Hidden hermitage | Cube | 6085274367288615576
+Cloud Gate temple interior | Cylinder | 6106132019779931231
+Nan's tea house | Cube | 6147479725897889764
+Hidden hermitage | Cube | 6165097508262008722
+Cloud Gate temple | Cube | 6194485438184175696
+Nan's tea house interior | Cube | 6201372204783576122
+Nan's tea house | Cube | 6217519093908440682
+Cloud Gate temple interior | Cylinder | 6251803734577283638
+Nan's tea house | Cube | 6271951920159610287
+Cloud Gate temple | Cube | 6285009459185907016
+Cloud Gate temple | Cube | 6304200561654298318
+Cloud Gate temple | Cube | 6304408090028233626
+Hidden hermitage interior | Cube | 6329140835626135949
+Hidden hermitage interior | Cube | 6357851411675808842
+Cloud Gate temple interior | Cube | 6379571027029640051
+Cloud Gate temple | Cube | 6405957307826931111
+Nan's tea house interior | Cylinder | 6431202243940022495
+Cloud Gate temple interior | Cube | 6438107320452848195
+Hidden hermitage interior | Cube | 6442939001659163092
+Hidden hermitage interior | Cube | 6457201683218936435
+Cloud Gate temple interior | Cube | 6501760497911015363
+Cloud Gate temple interior | Cube | 6537479306038382291
+Cloud Gate temple | Cube | 6538764218219539897
+Hidden hermitage interior | Cylinder | 6598098765800347796
+Nan's tea house interior | Cube | 6635055148970577858
+Cloud Gate temple | Cube | 6644973550930781093
+Hidden hermitage | Cube | 6703125371029142428
+Hidden hermitage | Cube | 6711225263278284273
+Nan's tea house interior | Cube | 6714544458446990416
+Hidden hermitage interior | Cube | 6722533275546356456
+Hidden hermitage | Cube | 6730899037796195573
+Cloud Gate temple interior | Cylinder | 6740854639892654516
+Hidden hermitage | Cube | 6746765675901021234
+Cloud Gate temple | Cube | 6748477984299978702
+Hidden hermitage | Cube | 6775396829103212587
+Cloud Gate temple interior | Cube | 6790484335969523267
+Hidden hermitage interior | Cube | 6831057520163235490
+Hidden hermitage | Cube | 6862877833317857161
+Cloud Gate temple interior | Cube | 6880061742235468828
+Nan's tea house | Cube | 6901016637566409360
+Hidden hermitage interior | Cube | 6901095948023857975
+Hidden hermitage | Cube | 6901438644770746013
+Hidden hermitage interior | Cube | 6904637710770942999
+Nan's tea house | Cube | 6907009367489894074
+Cloud Gate temple interior | Cube | 6934927190084886162
+Hidden hermitage | Cube | 6975992676122587219
+Cloud Gate temple | Cube | 7028610924049983926
+Hidden hermitage | Cube | 7028641556759033397
+Cloud Gate temple interior | Cylinder | 7036155745616059038
+Cloud Gate temple | Cube | 7072587416549686260
+Nan's tea house | Cube | 7087249625623442450
+Hidden hermitage interior | Cube | 7092704337777318085
+Cloud Gate temple interior | Cube | 7136354203154442624
+Cloud Gate temple | Cube | 7140149734861212368
+Nan's tea house | Cube | 7140679693953450043
+Nan's tea house interior | Cube | 7146753529299388081
+Hidden hermitage interior | Cube | 7154528874960809667
+Cloud Gate temple interior | Cube | 7184416274913051762
+Nan's tea house interior | Cube | 7195983470000601688
+Cloud Gate temple interior | Cube | 7198711763450511417
+Hidden hermitage interior | Cube | 7200749354250587699
+Cloud Gate temple | Cube | 7225392791769535011
+Cloud Gate temple interior | Cube | 7227148448053764902
+Nan's tea house | Cube | 7230569076226751077
+Nan's tea house interior | Cube | 7237903202174913176
+Hidden hermitage | Cube | 7238203298227465479
+Cloud Gate temple | Cube | 7254236397997248309
+Hidden hermitage | Cube | 7256950747473077842
+Hidden hermitage | Cube | 7266902929861262897
+Hidden hermitage | Cube | 7267864007629062389
+Hidden hermitage | Cube | 7269636049384980255
+Nan's tea house | Cube | 7274177021545871048
+Hidden hermitage interior | Cylinder | 7297217386844875571
+Cloud Gate temple | Cube | 7310099588324608868
+Cloud Gate temple interior | Cylinder | 7318942223265383741
+Nan's tea house | Cube | 7332828601758889272
+Cloud Gate temple interior | Cube | 7408818338396252007
+Nan's tea house | Cube | 7422604155109866929
+Cloud Gate temple interior | Cylinder | 7431554338491483071
+Hidden hermitage interior | Cylinder | 7434650721019120982
+Cloud Gate temple | Cube | 7435458563823911964
+Hidden hermitage | Cube | 7450880490449337612
+Cloud Gate temple interior | Cube | 7451073302128847391
+Nan's tea house interior | Cube | 7474724647993832088
+Hidden hermitage | Cube | 7498799794304375282
+Hidden hermitage | Cube | 7520301442140247914
+Cloud Gate temple | Cube | 7520690030103730000
+Cloud Gate temple | Cube | 7524067986904635283
+Cloud Gate temple | Cube | 7529628893573088615
+Nan's tea house interior | Cube | 7536266799412289320
+Nan's tea house interior | Cylinder | 7568519263827172571
+Nan's tea house | Cube | 7572607455262987610
+Hidden hermitage interior | Cube | 7588299259771310418
+Cloud Gate temple | Cube | 7600957381715242111
+Cloud Gate temple | Cube | 7612978127686435956
+Nan's tea house interior | Cube | 7615861972479579444
+Cloud Gate temple | Cube | 7635607860348791073
+Nan's tea house | Cube | 7687174913232172140
+Hidden hermitage interior | Cube | 7705064512876780079
+Cloud Gate temple | Cube | 7706865606954199414
+Nan's tea house interior | Cylinder | 7708418507333263893
+Nan's tea house | Cube | 7711794650612042065
+Nan's tea house interior | Cube | 7721046599108386081
+Cloud Gate temple | Cube | 7725607192997519309
+Hidden hermitage interior | Cube | 7733345211162273240
+Cloud Gate temple | Cube | 7735225076454725749
+Cloud Gate temple | Cube | 7757015930344938547
+Nan's tea house interior | Cylinder | 7772091362115168168
+Cloud Gate temple interior | Cube | 7781464340569471059
+Nan's tea house | Cube | 7782085431779570043
+Cloud Gate temple | Cube | 7805818991300449546
+Hidden hermitage | Cube | 7833197665812493195
+Nan's tea house interior | Cube | 7902362821925356368
+Cloud Gate temple | Cube | 7921998855973275902
+Nan's tea house interior | Cylinder | 7946660616761436042
+Hidden hermitage | Cube | 7968835059808413145
+Cloud Gate temple interior | Cube | 7976422585028173161
+Hidden hermitage interior | Cube | 7985496582894028290
+Hidden hermitage interior | Cube | 7987120486526857695
+Cloud Gate temple | Cube | 7988218964753037503
+Nan's tea house interior | Cylinder | 8002953122822737586
+Hidden hermitage interior | Cylinder | 8024277514703727655
+Hidden hermitage | Cube | 8025224345460890264
+Cloud Gate temple interior | Cube | 8034160257206486008
+Nan's tea house interior | Cube | 8079312228132277763
+Cloud Gate temple | Cube | 8094505417251759721
+Cloud Gate temple | Cube | 8105726501375885629
+Nan's tea house interior | Cube | 8111357275547629004
+Nan's tea house interior | Cube | 8112920193821922951
+Hidden hermitage interior | Cube | 8135476081694157279
+Cloud Gate temple | Cube | 8142706239624782260
+Hidden hermitage | Cylinder | 8156180677970835755
+Nan's tea house | Cube | 8160887059473274019
+Hidden hermitage | Cube | 8204255664985239456
+Hidden hermitage interior | Cube | 8257728214878119266
+Hidden hermitage interior | Cube | 8282484302623587676
+Cloud Gate temple | Cube | 8283151911975961639
+Hidden hermitage | Cube | 8313635459952964510
+Nan's tea house | Cube | 8316264560626162790
+Cloud Gate temple interior | Cube | 8316860754246455505
+Nan's tea house interior | Cube | 8343489651120855082
+Cloud Gate temple | Cube | 8344085407610454050
+Nan's tea house | Cube | 8350849607825600725
+Cloud Gate temple interior | Cube | 8362576652557353913
+Nan's tea house | Cube | 8363130825364613363
+Nan's tea house interior | Cube | 8419783358557941420
+Nan's tea house interior | Cube | 8437274638429427599
+Cloud Gate temple | Cube | 8448643527957989188
+Hidden hermitage | Cube | 8465732356111853879
+Nan's tea house interior | Cube | 8466732407196562376
+Cloud Gate temple | Cube | 8483275655949091409
+Cloud Gate temple interior | Cube | 8510437759618572618
+Cloud Gate temple | Cube | 8569244161846881411
+Hidden hermitage | Cube | 8579957016099175493
+Cloud Gate temple | Cube | 8603686985966685252
+Cloud Gate temple | Cube | 8612548687921048622
+Nan's tea house interior | Cube | 8613913396606231590
+Cloud Gate temple | Cube | 8626931096847222138
+Nan's tea house | Cube | 8644845802545416430
+Cloud Gate temple interior | Cube | 8670866939394794374
+Cloud Gate temple interior | Cube | 8679033417198106048
+Nan's tea house | Cube | 8713881528314496732
+Cloud Gate temple interior | Cube | 8725454172197931062
+Hidden hermitage interior | Cylinder | 8754145434375131162
+Nan's tea house interior | Cube | 8783883067884687341
+Hidden hermitage | Cube | 8786606216420292564
+Nan's tea house interior | Cube | 8800967361354627184
+Hidden hermitage interior | Cube | 8801288131310154194
+Nan's tea house interior | Cube | 8850780425861581918
+Nan's tea house interior | Cube | 8853456630231466610
+Cloud Gate temple interior | Cube | 8880141422102798708
+Nan's tea house interior | Cube | 8887881585284532152
+Nan's tea house | Cube | 8894593144336993856
+Cloud Gate temple | Cube | 8912636087192762656
+Cloud Gate temple | Cube | 8931545543189511636
+Nan's tea house | Cube | 8933458743931115606
+Hidden hermitage interior | Cube | 8948313552254511739
+Cloud Gate temple interior | Cube | 8974700301089090734
+Cloud Gate temple interior | Cube | 8982343825906720746
+Cloud Gate temple | Cube | 8983262565379213929
+Cloud Gate temple interior | Cube | 9025858422340684303
+Cloud Gate temple interior | Cylinder | 9038021589201087769
+Hidden hermitage | Cube | 9060895158622579583
+Hidden hermitage | Cube | 9085235258557518585
+Hidden hermitage | Cube | 9124924440989388767
+Cloud Gate temple interior | Cube | 9183627758267639843
+Cloud Gate temple | Cube | 9201097180040578197
